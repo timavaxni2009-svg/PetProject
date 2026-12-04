@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-export default function AboutSection() {
+export default function (A) {
   return (
     <section id="about" className="flex items-center min-w-15/20 justify-around h-[650px]">
         <div className="">

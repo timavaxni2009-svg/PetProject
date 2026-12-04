@@ -7,13 +7,15 @@ interface HeaderProps {
     children: React.ReactNode
 }
 
-export function Header({className, children}: HeaderProps){
-    return(
-        <header className={"border-b items-center justify-around flex w-full" + className}>
-            <Image width="190" height="40" className="h-13" src={'/Group_73.svg'} />
-            <Container className="">
-                {children}
-            </Container>
-        </header>
-    );
+export function Header({children }: HeaderProps) {
+  return (
+    <header className={`border-b border-gray-200`}>
+      <Container>
+        <div className="flex h-20 items-center justify-around">
+            <Image src="/Group_73.svg" alt="Huliana" width={150} height={40} priority />
+          {children}
+        </div>
+      </Container>
+    </header>
+  );
 }
