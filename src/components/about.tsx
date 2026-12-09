@@ -10,7 +10,7 @@ export default function AboutSection() {
                 <p className=" text-3xl lg:text-[36px]">обратиться за красивой улыбкой в Huliana</p>
             </div>
             {AboutData.map((item) => (
-                <div key={item.label} className="bg-gradient-to-b grid gap-5 from-white to-gray-100 text-sm lg:text-xl grid items-center w-full border border-gray-400 rounded-4xl p-5 font-medium">
+                <div key={item.label} className="bg-gradient-to-b from-white to-gray-100 grid gap-5  text-sm lg:text-xl grid items-center w-full border border-gray-400 rounded-4xl p-5 font-medium">
                     {item.img}
                     {item.label}
                 </div>
