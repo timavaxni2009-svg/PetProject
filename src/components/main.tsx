@@ -17,7 +17,6 @@ export default function MainSection() {
         </p>
       </div>
 
-      {/* Блок с фото */}
       <div className="lg:w-2/4">
         <Image 
           width={1000} 

@@ -1,17 +1,20 @@
 import Image from "next/image";
+import { AboutData } from "../shared/data/about.data";
 
-export default function (A) {
+export default function AboutSection() {
   return (
-    <section id="about" className="flex items-center min-w-15/20 justify-around h-[650px]">
-        <div className="">
-            <div className="flex gap-3">
-                <h1 className="text-[64px]">Врачи</h1>
-                <h1 className="text-[64px] font-bold">Huliana</h1>
+    <section id="about" className="items-center flex px-10 h-full justify-center lg:h-[650px]">
+        <div className="grid lg:grid-cols-3 h-full lg:h-4/5 gap-10 lg:gap-20 grid-cols-1">
+            <div className="grid gap-5">
+                <span className="font-bold text-4xl lg:text-[40px]">5 причин</span>
+                <p className=" text-3xl lg:text-[36px]">обратиться за красивой улыбкой в Huliana</p>
             </div>
-            <p className="text-[25px]">Наши специалисты справляются с самыми сложными<br/>патологиями прикуса и готовы предоставить<br/>комплексное стоматологическое лечение</p>
-        </div>
-        <div className="">
-            <Image width="623" height="434" className="h-434px" src={'/main.png'} />
+            {AboutData.map((item) => (
+                <div key={item.label} className="bg-gradient-to-b grid gap-5 from-white to-gray-100 text-sm lg:text-xl grid items-center w-full border border-gray-400 rounded-4xl p-5 font-medium">
+                    {item.img}
+                    {item.label}
+                </div>
+            ))} 
         </div>
     </section>
   );
