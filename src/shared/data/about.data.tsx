@@ -38,7 +38,7 @@
 
         },
         {
-            img: <Image 
+            img: <Image
                     width={60} 
                     height={100} 
                     className="h-auto object-cover" 

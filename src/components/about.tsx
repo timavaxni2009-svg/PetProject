@@ -3,7 +3,7 @@ import { AboutData } from "../shared/data/about.data";
 
 export default function AboutSection() {
   return (
-    <section id="about" className="items-center flex px-10 h-full justify-center lg:h-[650px]">
+    <section id="about" className="items-center flex px-8 lg:px-20 h-full justify-center lg:h-[650px]">
         <div className="grid lg:grid-cols-3 h-full lg:h-4/5 gap-10 lg:gap-20 grid-cols-1">
             <div className="grid gap-5">
                 <span className="font-bold text-4xl lg:text-[40px]">5 причин</span>
