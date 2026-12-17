@@ -1,4 +1,6 @@
 export interface sMenu {
-    img: any;
+    doctor: string;
+    patient: string;
+    date: string;
     label: string;
 }

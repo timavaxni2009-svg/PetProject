@@ -1,4 +1,3 @@
-import { APP_ROUTES } from "../routes/app.route";
 import { iMenu } from "../types/menu.type";
 
 export const MenuData: iMenu[] = [

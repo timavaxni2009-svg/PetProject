@@ -1,8 +1,7 @@
-    import { APP_ROUTES } from "../routes/app.route";
-    import { sMenu } from "../types/services.data";
+    import { uMenu } from "../types/about.type";
     import Image from "next/image";
     
-    export const DoctorsData: sMenu[] = [
+    export const DoctorsData: uMenu[] = [
         {
             img: <Image 
                     width={250} 

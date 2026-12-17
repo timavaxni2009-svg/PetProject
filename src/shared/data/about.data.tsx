@@ -1,4 +1,3 @@
-    import { APP_ROUTES } from "../routes/app.route";
     import { uMenu } from "../types/about.type";
     import Image from "next/image";
     
