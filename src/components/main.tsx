@@ -2,10 +2,7 @@ import Image from "next/image";
 
 export default function MainSection() {
   return (
-    <section 
-      id="about" 
-      className="relative overflow-hidden flex flex-col lg:flex-row items-center justify-center gap-10 lg:gap-20 py-16 lg:py-24 w-full max-w-[1440px] mx-auto px-4 lg:px-10"
-    >
+    <section id="main" className="relative overflow-hidden flex flex-col lg:flex-row items-center justify-center gap-10 lg:gap-20 py-16 lg:py-24 w-full max-w-[1440px] mx-auto px-4 lg:px-10">
       <div className="relative z-10 flex flex-col items-center lg:items-start text-center lg:text-left">
         <div className="flex gap-3 flex-wrap justify-center lg:justify-start">
           <h1 className="text-4xl md:text-[64px] leading-tight">
@@ -16,7 +13,6 @@ export default function MainSection() {
           Наши специалисты справляются с самыми сложными патологиями прикуса и готовы предоставить комплексное стоматологическое лечение
         </p>
       </div>
-
       <div className="lg:w-2/4">
         <Image 
           width={1000} 
