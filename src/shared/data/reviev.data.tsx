@@ -1,6 +1,7 @@
     import { uMenu } from "../types/about.type";
+    import { sMenu } from "../types/services.data";
     
-    export const ReviewData: uMenu[] = [
+    export const ReviewData: sMenu[] = [
         {
             doctor:"Кульфаев Русул Разакович",
             patient:"Панкова Ульяна Дмитриевна",

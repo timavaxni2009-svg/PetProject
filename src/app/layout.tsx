@@ -9,7 +9,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Header>
           <Menu/>
         </Header>
-        <main>{children}</main>
+        {children}
       </body>
     </html>
   );

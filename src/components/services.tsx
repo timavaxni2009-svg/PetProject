@@ -3,7 +3,7 @@ import { ServicesData } from "../shared/data/services.data";
 
 export default function ServicesSection() {
   return (
-    <section id="services" className="items-center max-w-[1420px] m-auto flex px-8 lg:px-20 lg:py-24 py-16 h-full justify-center h-full">
+    <section id="services" className="items-center max-w-[1420px] m-auto py-16 flex px-8 lg:px-20 py-24  h-full justify-center">
         <div>
         <div className="gap-5 mb-20 grid">
             <span className="font-semibold justify-center flex text-4xl lg:text-[64px]">Комплексная стоматология</span>

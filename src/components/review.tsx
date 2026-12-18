@@ -1,23 +1,49 @@
+// src/components/review.tsx
 import { ReviewData } from "../shared/data/reviev.data";
 
 export default function ReviewSection() {
   return (
-    <section id="services" className="items-center max-w-[1420px] m-auto flex px-8 lg:px-20 lg:py-24 py-16 h-full justify-center h-full">
-        <div>
-            <div className="gap-5 mb-20 grid">
-                <span className="font-semibold justify-left flex text-4xl lg:text-[64px]">Отзывы о врачах</span>
+    <section id="reviev" className="items-center max-w-[1420px] m-auto px-8 lg:px-20 py-24  h-full justify-center">
+      <h2 className="text-4xl gap-5 mb-10 flex lg:text-[64px] font-bold mb-8">
+        Отзывы о врачах
+      </h2>
+
+      <div
+        className="
+          flex gap-4 overflow-x-auto pb-4 px-4
+          lg:grid lg:grid-cols-3 lg:gap-6 lg:overflow-visible lg:pb-0 lg:mx-auto lg:px-0
+        "
+      >
+        {ReviewData.map((item) => (
+          <div
+            key={item.label}
+            className="
+              snap-start shrink-0 w-[320px] max-w-[85vw]
+              lg:w-auto lg:max-w-none lg:shrink
+              bg-gradient-to-br from-[#EAF4FF] to-[#F7FBFF]
+              rounded-2xl border border-gray-400
+              p-5 flex flex-col gap-3
+            "
+          >
+
+            <div>
+              <p className="text-xs text-gray-500">Врач</p>
+              <p className="font-medium text-gray-900">{item.doctor}</p>
             </div>
-            <div className="grid lg:grid-cols-3 h-full lg:h-4/5 gap-10 lg:gap-20 grid-cols-2">
-                {ReviewData.map((item) => (
-                    <div key={item.label} className="bg-gradient-to-b from-white to-blue-100 grid gap-5 text-sm lg:text-xl grid border border-gray-400 rounded-4xl p-5 font-medium">
-                        {item.doctor}
-                        {item.patient}
-                        {item.date}
-                        {item.label}
-                    </div>
-                ))} 
+
+            <div>
+              <p className="text-xs text-gray-500">Пациент</p>
+              <p className="font-medium text-gray-900">{item.patient}</p>
             </div>
-        </div>
+
+            <p className="text-sm font-medium text-gray-900">{item.date}</p>
+
+            <p className="text-sm text-gray-700 leading-relaxed mt-1">
+              {item.label}
+            </p>
+          </div>
+        ))}
+      </div>
     </section>
   );
 }
