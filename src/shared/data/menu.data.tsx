@@ -23,7 +23,7 @@ export const MenuData: iMenu[] = [
     },
     {
         label: "Отзывы",
-        uri: `#reviews`,
+        uri: `#reviev`,
     },
     {
         label: "Контакты",
