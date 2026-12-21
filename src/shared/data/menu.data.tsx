@@ -19,7 +19,7 @@ export const MenuData: iMenu[] = [
     },
     {
         label: "Цены и акции",
-        uri: `#prices`,
+        uri: `#catalog`,
     },
     {
         label: "Отзывы",
@@ -27,6 +27,6 @@ export const MenuData: iMenu[] = [
     },
     {
         label: "Контакты",
-        uri: `#contacts`,
+        uri: `#contact`,
     },
 ];
