@@ -1,6 +1,7 @@
 import { Header } from "./widgets/header";
 import { Menu } from "./widgets/header";
 import "./globals.css";
+import Footer from "./widgets/footer/footer";
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -10,6 +11,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Menu/>
         </Header>
         {children}
+        <Footer/>
       </body>
     </html>
   );

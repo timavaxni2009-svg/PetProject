@@ -12,7 +12,7 @@ export function Header({children }: HeaderProps) {
     <header className={`border-b border-gray-200`}>
       <Container>
         <div className="flex h-20 items-center justify-around">
-            <Image src="/Group_73.svg" alt="Huliana" width={150} height={40} priority />
+            <Image src="/Group_73.svg" alt="Huliana" width={150} height={40}/>
           {children}
         </div>
       </Container>
